@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --border: #e7e2d9;
+  --text: #1c1917;
+  --muted: #57534e;
+  --saffron: #d97706;
+  --saffron-dark: #b45309;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+h1,
+h2,
+.font-display {
+  font-family: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6cfc2;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
